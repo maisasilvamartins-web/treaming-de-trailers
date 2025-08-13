@@ -1,0 +1,73 @@
+/* Resetando margens e padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+h1 {
+    color: #333;
+    font-size: 36px;
+}
+
+.video-player {
+    text-align: center;
+    margin-top: 30px;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.trailers-list {
+    margin-top: 40px;
+}
+
+.trailers-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.trailers-list li {
+    margin: 10px 0;
+}
+
+.trailer-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.trailer-btn:hover {
+    background-color: #555;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+}
